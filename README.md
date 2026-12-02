@@ -90,9 +90,6 @@
 <a href="https://www.linux.org/" target="_blank">
 <img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" height="50" />
 </a>  
-<a href="https://www.nginx.com/" target="_blank">
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nginx-original.svg" height="50" />
-</a>  
 </div>
 
 </td>
