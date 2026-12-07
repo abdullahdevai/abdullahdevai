@@ -5,98 +5,71 @@
 </picture>
 
 ##
-
-
-## My Skill Set  
-<table>
-<tr>
-<td valign="top" width="33%">
-
-### Frontend  
-<div align="center">  
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" height="50" />
-</a>  
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" height="50" />
-</a>  
-<a href="https://getbootstrap.com/" target="_blank">
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/bootstrap-plain.svg" height="50" />
-</a>  
-<a href="https://www.javascript.com/" target="_blank">
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" height="50" />
-</a>  
-<a href="https://www.typescriptlang.org/" target="_blank">
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/typescript-original.svg" height="50" />
-</a>  
-<a href="https://reactjs.org/" target="_blank">
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" height="50" />
-</a>  
-<a href="https://nextjs.org/" target="_blank">
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nextjs.png" height="50" />
-</a>  
-<a href="https://vuejs.org/" target="_blank">
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/vuejs-original-wordmark.svg" height="50" />
-</a>  
-</div>
-
-</td>
-
-<td valign="top" width="33%">
-
-### Backend  
-<div align="center">  
-<a href="https://nodejs.org/" target="_blank">
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nodejs-original-wordmark.svg" height="50" />
-</a>  
-<a href="https://www.php.net/" target="_blank">
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/php-original.svg" height="50" />
-</a>  
-<a href="https://laravel.com/" target="_blank">
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/laravel-plain-wordmark.svg" height="50" />
-</a>  
-<a href="https://www.python.org/" target="_blank">
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" height="50" />
-</a>  
-<a href="https://jquery.com/" target="_blank">
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/jquery.png" height="50" />
-</a>  
-</div>
-
-</td>
-
-<td valign="top" width="33%">
-
-### Database  
-<div align="center">  
-<a href="https://www.mysql.com/" target="_blank">
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" height="50" />
-</a>  
-<a href="https://www.mongodb.com/" target="_blank">
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mongodb-original-wordmark.svg" height="50" />
-</a>  
-<a href="https://git-scm.com/" target="_blank">
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" height="50" />
-</a>  
-<a href="https://github.com/" target="_blank">
+<p align="center">
   <img
-    src="https://cdn.simpleicons.org/github/181717"
-    alt="GitHub"
-    width="50"
-    height="50"
-    style="margin: 10px;"
+    src="https://raw.githubusercontent.com/abdullahdevai/abdullahdevai/main/abdullah-animation.svg"
+    width="100%"
+    alt="Abdullah - Full Stack Developer"
   />
-</a> 
-<a href="https://www.linux.org/" target="_blank">
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" height="50" />
-</a>  
-</div>
+</p>
+
+
+<!-- ==================== MY SKILL SET ==================== -->
+
+<h2 align="center">🛠️ My Skill Set</h2>
+
+<p align="center">
+  Technologies and tools I use to build modern web applications.
+</p>
+
+<br/>
+
+<table align="center">
+<tr>
+
+<!-- FRONTEND -->
+<td align="center" width="33%" valign="top">
+
+<h3>🎨 Frontend</h3>
+
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,ts,react,nextjs,vue&perline=4"
+     alt="Frontend Skills" />
 
 </td>
+
+<!-- BACKEND -->
+<td align="center" width="33%" valign="top">
+
+<h3>⚙️ Backend</h3>
+
+<img src="https://skillicons.dev/icons?i=nodejs,php,laravel,python,jquery&perline=3"
+     alt="Backend Skills" />
+
+</td>
+
+<!-- DATABASE & TOOLS -->
+<td align="center" width="33%" valign="top">
+
+<h3>🗄️ Database & Tools</h3>
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,linux&perline=3"
+     alt="Database and Tools" />
+
+</td>
+
 </tr>
 </table>
 
 <br/>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Frontend-Development-0A7EA4?style=flat-square" />
+  <img src="https://img.shields.io/badge/Backend-Development-16A34A?style=flat-square" />
+  <img src="https://img.shields.io/badge/Database-Management-8B5CF6?style=flat-square" />
+</p>
+
+<!-- ==================== END SKILL SET ==================== -->
+
 
 ## Connect with me  
 <div align="center">
