@@ -1,0 +1,71 @@
+
+<svg width="1000" height="250" viewBox="0 0 1000 250"
+     fill="none" xmlns="http://www.w3.org/2000/svg">
+
+  <defs>
+    <linearGradient id="gradient" x1="0" y1="0" x2="1000" y2="0">
+      <stop offset="0%" stop-color="#00FFA3">
+        <animate attributeName="stop-color"
+          values="#00FFA3;#00C2FF;#A855F7;#00FFA3"
+          dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#00C2FF">
+        <animate attributeName="stop-color"
+          values="#00C2FF;#A855F7;#00FFA3;#00C2FF"
+          dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1000" height="250" rx="18" fill="#111820"/>
+
+  <path d="M50 190 H950" stroke="#263642" stroke-width="1"/>
+
+  <text x="500" y="112"
+        text-anchor="middle"
+        font-family="Arial, sans-serif"
+        font-size="76"
+        font-weight="bold"
+        letter-spacing="8"
+        fill="url(#gradient)"
+        filter="url(#glow)">
+    ABDULLAH
+    <animate attributeName="opacity"
+      values="0.4;1;0.8;1"
+      dur="3s" repeatCount="indefinite"/>
+  </text>
+
+  <text x="500" y="155"
+        text-anchor="middle"
+        font-family="Arial, sans-serif"
+        font-size="19"
+        letter-spacing="5"
+        fill="#A8B5C2">
+    FULL STACK DEVELOPER
+  </text>
+
+  <circle cx="200" cy="195" r="4" fill="#00FFA3">
+    <animate attributeName="cx"
+      values="200;800;200"
+      dur="5s" repeatCount="indefinite"/>
+  </circle>
+
+  <rect x="200" y="193" width="600" height="2"
+        rx="1" fill="#263642"/>
+
+  <rect x="200" y="193" width="80" height="2"
+        rx="1" fill="url(#gradient)">
+    <animate attributeName="x"
+      values="200;720;200"
+      dur="5s" repeatCount="indefinite"/>
+  </rect>
+
+</svg>
